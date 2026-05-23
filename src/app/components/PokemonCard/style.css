@@ -1,0 +1,16 @@
+.ContainerPokemons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.ContainerCard {
+    border: 1px solid #ccc;
+    padding: 10px;
+    width: 150px;
+    text-align: center;
+}
+
+.ContainerCard img {
+    width: 100%;
+}

@@ -1,0 +1,7 @@
+.PaginadorContainer {
+    display: flex;
+    gap: 15px;
+    align-items: center;
+    margin-top: 20px;
+    width: 100%;
+}
